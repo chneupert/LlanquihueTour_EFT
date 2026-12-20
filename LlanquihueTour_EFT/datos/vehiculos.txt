@@ -1,0 +1,1 @@
+VEHICULO;ABCD12;Minibús;12

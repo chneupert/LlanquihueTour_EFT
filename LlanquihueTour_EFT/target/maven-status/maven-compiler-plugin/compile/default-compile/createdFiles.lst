@@ -1,0 +1,14 @@
+model\Registrable.class
+util\Validaciones.class
+model\Persona.class
+service\CargadorEntidades.class
+app\Main.class
+model\Direccion.class
+model\ColaboradorExterno.class
+model\Empleado.class
+model\GuiaTuristico.class
+data\GestorEntidades.class
+ui\VentanaPrincipal.class
+model\Cliente.class
+exception\DatoInvalidoException.class
+model\Vehiculo.class

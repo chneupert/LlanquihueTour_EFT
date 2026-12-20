@@ -1,0 +1,9 @@
+# tipo;rut;nombre;telefono;calle;numero;comuna;region;detalle
+CLIENTE;12345678-5;Ana Perez;+56911111111;Los Volcanes;123;Llanquihue;Los Lagos;
+EMPLEADO;11111111-1;Luis Soto;+56922222222;Costanera;456;Puerto Varas;Los Lagos;Guia turistico|850000
+EMPLEADO;22222222-2;Maria Diaz;+56933333333;Los Volcanes;123;Llanquihue;Los Lagos;Operadora|780000
+CLIENTE;13333333-9;Camila Rojas;+56944444444;San Martin;85;Frutillar;Los Lagos;
+# Ejemplo de duplicado: se ignora y se informa
+CLIENTE;12345678-5;Ana Duplicada;+56955555555;Otra Calle;1;Llanquihue;Los Lagos;
+# Ejemplo de sueldo inválido: se ignora y se informa
+EMPLEADO;33333333-3;Ejemplo Invalido;+56966666666;Otra Calle;2;Llanquihue;Los Lagos;Operador|-1
